@@ -34,6 +34,9 @@
     "minimum-stability": "dev",
     "prefer-stable": true,
     "extra": {
+        "composer-patches": {
+            "patches-file": "composer.patches.json"
+        },
         "drupal-scaffold": {
             "locations": {
                 "web-root": "./web"
