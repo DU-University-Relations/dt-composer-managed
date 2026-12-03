@@ -9,6 +9,7 @@ Technical planning and backlog building for the University of Denver Drupal them
 | [ContentTypes/](./ContentTypes) | Proposed Drupal node types. |
 | [MediaTypes/](./MediaTypes) | Proposed Drupal media types. |
 | [ParagraphTypes/](./ParagraphTypes) | Proposed Drupal paragraph types. |
+| [ResponsiveImageGroups/](./ResponsiveImageGroups) | Proposed Drupal responsive image groups and their image contracts. |
 | [TextFilters/](./TextFilters) | Proposed Drupal text formats and filters. |
 | [ViewModes/](./ViewModes) | Proposed Drupal view modes, grouped by entity type. |
 

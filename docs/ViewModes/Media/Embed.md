@@ -13,7 +13,7 @@ Machine name: `embed` (entity type: Media)
 
 | Bundle | Fields shown | Notes |
 | --- | --- | --- |
-| Image | Source image field | Responsive image formatter using a group that scales down to fit available width, preserves the original composition and aspect ratio, and does not crop. See the [responsive image contract](../../Components/MediaEmbed/MediaEmbed.md#responsive-image-contract). |
+| Image | Source image field | Responsive image formatter using a group that scales down to fit available width, preserves the original composition and aspect ratio, and does not crop. Uses the [Image Embed](../../ResponsiveImageGroups/ImageEmbed.md) responsive image group (`image_embed`). See also the [responsive image contract](../../Components/MediaEmbed/MediaEmbed.md#responsive-image-contract). |
 | Remote Video | Source video field | oEmbed formatter rendering a 16:9 provider iframe directly, without a thumbnail or click-to-load placeholder. |
 
 - The caption is **not** displayed in this view mode. Caption output is controlled by the paragraph (see [Caption logic](../../ParagraphTypes/MediaEmbed.md#caption-logic)), so `field_caption` stays hidden here.

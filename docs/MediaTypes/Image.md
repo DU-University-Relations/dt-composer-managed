@@ -1,6 +1,6 @@
 # Image
 
-Still images used across the site, including in [Media Embed](../Components/MediaEmbed/MediaEmbed.md).
+Still images used across the site, including in [Media Embed](../Components/MediaEmbed/MediaEmbed.md) and as the headshot in [Block Quote](../Components/BlockQuote/BlockQuote.md).
 
 ## Source
 
@@ -19,4 +19,5 @@ Still images used across the site, including in [Media Embed](../Components/Medi
 
 - `Embed` view mode, consumed by Media Embed. See [Media/Embed](../ViewModes/Media/Embed.md).
 - The Embed view mode uses a responsive image group that scales images down without cropping or changing their original composition or aspect ratio. See the [responsive image contract](../Components/MediaEmbed/MediaEmbed.md#responsive-image-contract).
+- `Block Quote` view mode, consumed by Block Quote. See [Media/BlockQuote](../ViewModes/Media/BlockQuote.md) and the [Block Quote responsive image group](../ResponsiveImageGroups/BlockQuote.md).
 - No credit or copyright field is currently needed.

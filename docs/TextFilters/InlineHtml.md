@@ -1,6 +1,6 @@
 # Inline HTML
 
-A restricted text format for short text such as captions: one paragraph with basic inline formatting.
+A restricted text format for short text such as captions and quotes: one paragraph with basic inline formatting.
 
 Machine name: `inline_html`
 
@@ -22,6 +22,7 @@ CKEditor 5 toolbar: Bold, Italic, Link. Nothing else.
 
 - `field_caption` on the [Image](../MediaTypes/Image.md) and [Remote Video](../MediaTypes/RemoteVideo.md) media types.
 - `field_caption` on the [Media Embed](../ParagraphTypes/MediaEmbed.md) paragraph type.
+- `field_quote` on the [Block Quote](../ParagraphTypes/BlockQuote.md) paragraph type.
 
 Each field should allow only this format so authors can't switch formats.
 

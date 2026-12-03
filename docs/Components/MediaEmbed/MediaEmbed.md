@@ -21,13 +21,15 @@ Figma links:
 
 ## Responsive image contract
 
+The full contract lives in [Image Embed](../../ResponsiveImageGroups/ImageEmbed.md); the summary below is kept for context.
+
 - **Status:** Planning; presentation behavior is agreed, Drupal configuration is not implemented.
 - **Scope:** Image media in the Embed view mode, consumed by the Media Embed component.
 - **Required presentation behavior:** Preserve the full image and its native ratio. Scale the rendered image down to fit its available width; do not crop or upscale.
 - **Composition selection:** Resolution switching only; no art direction or editorial crops.
-- **Proposed mapping:** A `Media Embed Image` responsive image group (`media_embed_image`) associated with the Media `embed` view mode. Use width-descriptor `srcset` candidates with appropriate `sizes`; derivative IDs, widths, and breakpoints remain to be determined from the implemented layout and supported browser requirements.
+- **Proposed mapping:** An `Image Embed` responsive image group (`image_embed`) associated with the Media `embed` view mode. Use width-descriptor `srcset` candidates with appropriate `sizes`; derivative IDs, widths, and breakpoints remain to be determined from the implemented layout and supported browser requirements.
 - **Layout reservation:** Preserve the source image's intrinsic dimensions/aspect ratio to avoid layout shift.
-- **Open implementation details:** Exact candidate widths and `sizes`, breakpoint mapping, loading priority, browser/density targets, fallback derivative, and whether to use WebP derivatives.
+- **Open implementation details:** Exact candidate widths and `sizes`, breakpoint mapping, loading priority, browser/density targets, and fallback derivative. All derivatives convert to WebP (see the [WebP rule](../../ResponsiveImageGroups/README.md)).
 
 ## Open questions
 
